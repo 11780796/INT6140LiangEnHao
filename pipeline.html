@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-page-node-id="iTLjWwnbr8J8Hd1k8YPkek">
+<head data-page-node-id="KX6mYB9L3FVjAQj75jNQ6p">
+<meta charset="UTF-8" data-page-node-id="8mlmJYgsnTarMxLZTevGhC">
+<meta name="viewport" content="width=device-width, initial-scale=1.0" data-page-node-id="4JEiSwEZPkgyVHRx5YWZ20">
+<title>02 技术与流程 · 在生成与交付之间</title>
+<meta name="description" content="前沿科技深度剖析与工作重塑研究：Hy3D 3.6 落在 PBR 流程的哪一段，以及它给建模师行业提出的四个问题。" data-page-node-id="f36tRTwlGaK4AKoDxn6Mjx">
+<link rel="stylesheet" href="assets/site.css" data-page-node-id="26UCWgZk1iyAqGxJYAMLHE">
+</head>
+<body data-page-node-id="BSrcNID5uhbAQKT76zmujf">
+
+<aside class="side" data-page-node-id="9e2qfV0enls7Lc1bGIX33L">
+  <a class="brand" href="index.html" data-page-node-id="LvobN8OrWhCi8dD6SsslfN">
+    <span class="mark" data-page-node-id="7tx62tpwIqODKwE4ks22JM">在生成与交付之间</span>
+    <span class="who" data-page-node-id="eFD2gW9ttlRXGa7k1lDYsL">INT6140 · ePortfolio</span>
+  </a>
+  <ul class="nav" data-page-node-id="ROkxWa6IZtvC1FvBorGJkT">
+    <li data-page-node-id="Ll9qofgGoFfSaFulmXpsXQ"><a href="index.html" data-page-node-id="2ch8TLrec2AY4gvXtC5Jkp"><span class="idx" data-page-node-id="yn3PQHxjhRnpkzEi3efIu8">00</span>首页</a></li>
+    <li data-page-node-id="Lp5M2yVVukCOMMoiIpHgCD"><a href="about.html" data-page-node-id="vs66PQ7t2AwKWNg3qAjKrg"><span class="idx" data-page-node-id="uJWDrBcLljuIHSvA7Dx7d0">01</span>职业画像</a></li>
+    <li data-page-node-id="tmECwI3ibagoFRV9bl4vHY"><a href="pipeline.html" class="is-active" data-page-node-id="IKQd1Ekw7cBbtKvZUmpKW9"><span class="idx" data-page-node-id="G8mGT8BJfHlW6lsuBPNf3f">02</span>技术与流程</a></li>
+    <li data-page-node-id="ncWnbzVJ5qRStjfebJXBcj"><a href="design.html" data-page-node-id="aDwOyNMlS4CgGZWjXCE0tl"><span class="idx" data-page-node-id="VA0Zs3OBvvUZKs3fY9e8MN">03</span>福祉设计</a></li>
+    <li><a href="reflect.html"><span class="idx">04</span>反思与路线</a></li>
+    <li data-page-node-id="zcR1hBKtctDDcuCl23hBhq"><a href="statement.html" data-page-node-id="YVwb6jbCsIBBnnY0TtN31Q"><span class="idx" data-page-node-id="fgdX4PyTFlxTFYtmfZY5GE">—</span>声明与参考</a></li>
+  </ul>
+  <div class="side-foot" data-page-node-id="RlpiWuZwOJJ2nJExDTWh3H">
+    <b data-page-node-id="5J8yEZsFRFcKfNm34upSW6">2026 · 秋</b>
+    当前版本 · 模块 01–04
+  </div>
+</aside>
+
+<div class="progress" data-page-node-id="vSbVimvrYvVMh3FSOClhs6"><i data-page-node-id="2OFUlyOBKoZoAbIi998Ojp"></i></div>
+
+<main data-page-node-id="y2sabkIKBnX81tx8Sf8KwR">
+  <header class="page-head" data-page-node-id="uqBgkib3A5vr0jPIMUYFEg">
+    <p class="kicker" data-page-node-id="WTgAXO70caXCzuftzWtuXa">02 · 前沿科技深度剖析与工作重塑研究</p>
+    <h1 data-page-node-id="cmlBHkG7gYvkC5Fnbwrshm">当 PBR 流程被生成式 AI 替代执行，<br data-page-node-id="sDWfGv2WeSgEDQb4EEkBaB">建模师剩下的工作是什么</h1>
+    <p class="lede" data-page-node-id="XpIfQsUTrwzDM3piZQ5fFd">Hy3D 3.6（生成式 AI）没有消灭建模师，它改变的是进入这个职业的能力结构要求。</p>
+  </header>
+
+  <section class="wrap reveal" data-page-node-id="NbVATSCfqmHoPVbaraf5B5">
+    <h3 id="iter" data-page-node-id="x4q5h384rCi8hFyi8J6DAs"><span class="n" data-page-node-id="gwcoBicQun5aO4uI8hOz4d">2.0</span>这两年的迭代：从“能生成”到“能进工作流”</h3>
+
+    <p data-page-node-id="HP27ac94TIO7XfENpeOj3v">要理解 Hy3D 3.6 为什么“前沿”，先看这两年 AI 建模的三级跳，每一级的差别都在“离工作流有多远”。</p>
+
+    <p><strong>第一代（2022–2023）· NeRF 与点云</strong> —— 能生成“看起来是 3D”的结果，却不可编辑、难导出、没有贴图，进不了任何生产环节。代表：谷歌 DreamFusion、OpenAI 的 Point-E。</p>
+
+    <p><strong>第二代（2024）· 单图秒级重建</strong> —— 有了网格与颜色，一张图零点几秒就能出图，但拓扑乱、材质不含 PBR，只能当预览。代表：Stability 与 Tripo 的 TripoSR、腾讯开源的混元 3D 1.0。</p>
+
+    <p><strong>第三代（2025–2026）· 生产级网格</strong> —— 开始直接产出水密网格、PBR 贴图与可用 UV，第一次摸到“能进工作流”的门槛。代表：微软 TRELLIS、腾讯混元 3D 2.1、影眸 Rodin，Hy3D 3.6 就站在这一级。</p>
+
+    <p>三代走的是同一条路，腾讯混元把它概括为：3D 生成的竞争，正从“能看”转向“能用”，拓扑、分件、UV 与 PBR 材质，第一次成了竞争的关键。这也正是我选择 Hy3D 3.6 作为研究方向的原因。</p>
+  </section>
+
+  <figure class="reveal" data-page-node-id="t2SZuqgM076NzVYb3Beupd">
+    <svg viewBox="0 0 860 360" role="img" aria-label="AI 建模技术三级跳：从 NeRF 与点云（DreamFusion、Point-E），到单图秒级重建（TripoSR、混元3D 1.0），再到生产级网格（TRELLIS、混元3D 2.1、Rodin），Hy3D 3.6 落在第三级" data-page-node-id="OgSnQdL6YlnXm3RpIIjQP2">
+      <g font-family="-apple-system,PingFang SC,sans-serif" data-page-node-id="tjjWHLotsST0BrZIYnMWFr">
+        <line x1="30" y1="316" x2="830" y2="316" stroke="#D3CEC0" data-page-node-id="HmC7b36dkZ5VjR1gRewzws"></line>
+        <path d="M825 316 l-8 -3 l2 6 z" fill="#9A9A90" data-page-node-id="Akoza3JemjcCOZLPtmSvRk"></path>
+
+        <line x1="425" y1="246" x2="425" y2="316" stroke="#C9C3B4" stroke-dasharray="3 3" data-page-node-id="p5ImsnOcCJWJhFlb2CRjAA"></line>
+        <line x1="695" y1="176" x2="695" y2="316" stroke="#C9C3B4" stroke-dasharray="3 3" data-page-node-id="DhCuxtzG3IhUaC8eORRDVr"></line>
+
+        <rect x="30" y="176" width="250" height="140" fill="#FBFBF9" stroke="#E4E0D5" data-page-node-id="AWCridl8yQQK2EPDrgXEm3"></rect>
+        <text x="46" y="198" font-size="9" fill="#9A9A90" letter-spacing=".5" data-page-node-id="qXIB1Ot2GJM7h09izSZ21t">2022 – 2023</text>
+        <text x="46" y="220" font-size="11" font-weight="600" fill="#3D3D36" data-page-node-id="P3UJj2CMGPEJzU9cPwJUoR">第一代 · NeRF / 点云</text>
+        <text x="46" y="242" font-size="8.5" fill="#9A9A90" data-page-node-id="22zhrPaIy1uWHKVOWkqFsS">例 · DreamFusion / Point-E</text>
+        <text x="46" y="264" font-size="9.5" fill="#6E6E64" data-page-node-id="j7NFWdWwSvbsSMs17pgqTg">能生成“看起来是 3D”的结果</text>
+        <text x="46" y="288" font-size="9" fill="#A9502B" data-page-node-id="YuvcXDcmbBs4G77184CaNl">不可编辑 · 难导出 · 无贴图</text>
+
+        <rect x="300" y="106" width="250" height="140" fill="#F5F0E4" stroke="#D3CEC0" data-page-node-id="iZJIwsI55c3jMivibQF3Q7"></rect>
+        <text x="316" y="128" font-size="9" fill="#9A9A90" letter-spacing=".5" data-page-node-id="tZoENtUIJiHO5F3Cs1LYXh">2024</text>
+        <text x="316" y="150" font-size="11" font-weight="600" fill="#3D3D36" data-page-node-id="97joB1b6dwlpSnxvLsxqZ3">第二代 · 单图秒级重建</text>
+        <text x="316" y="172" font-size="8.5" fill="#9A9A90" data-page-node-id="iFq3eqNtBrlAkmkVfDnsNK">例 · TripoSR / 混元 3D 1.0</text>
+        <text x="316" y="194" font-size="9.5" fill="#6B5220" data-page-node-id="HzzKFjxCQC1qb41R5IyX9R">有了网格与颜色，秒级出图</text>
+        <text x="316" y="218" font-size="9" fill="#A9502B" data-page-node-id="NfV22muUBROIkKlFAY7rCa">拓扑乱 · 无 PBR · 只能当预览</text>
+
+        <rect x="570" y="36" width="250" height="140" fill="#EAF1EF" stroke="#0B5B55" data-page-node-id="nbtPdDmDh1iw03hClW3A3E"></rect>
+        <text x="586" y="58" font-size="9" fill="#9A9A90" letter-spacing=".5" data-page-node-id="FkeET55IBLGjcGwCcf2LEP">2025 – 2026</text>
+        <text x="586" y="80" font-size="11" font-weight="600" fill="#0B5B55" data-page-node-id="AxEbUmbSVJRZlgxWONwVZo">第三代 · 生产级网格</text>
+        <text x="586" y="102" font-size="8.5" fill="#2E6C67" data-page-node-id="XtsMsAfka4cFbkEAX3DhqU">例 · TRELLIS / 混元 2.1 / Rodin</text>
+        <text x="586" y="124" font-size="9.5" fill="#0B5B55" data-page-node-id="Gnbwi1nJW2fsFNFwv44igK">水密网格 · PBR 贴图 · 可用 UV</text>
+        <text x="586" y="148" font-size="9" fill="#8A8578" data-page-node-id="C2RE6MGd3Etd9FnpQidy7x">绑定与低模仍需人工</text>
+
+        <rect x="688" y="4" width="120" height="24" rx="12" fill="#0B5B55" data-page-node-id="4H3gYI4SZ3gjPqMkQLNcuE"></rect>
+        <text x="748" y="20" font-size="11" fill="#FBFAF7" text-anchor="middle" font-weight="600" data-page-node-id="rOV68WhHYLX3D4HSLatyRc">Hy3D 3.6</text>
+
+        <text x="155" y="334" font-size="9" fill="#9A9A90" text-anchor="middle" data-page-node-id="3vqCt5spmVeI8Pg8KaMOTu">2022</text>
+        <text x="425" y="334" font-size="9" fill="#9A9A90" text-anchor="middle" data-page-node-id="TPnLFqyhyusCKpIIoFRxwz">2024</text>
+        <text x="695" y="334" font-size="9" fill="#9A9A90" text-anchor="middle" data-page-node-id="DhgikjYmZYznqiM1AWK2B1">2025–26</text>
+
+        <text x="430" y="354" font-size="10" fill="#6E6E64" text-anchor="middle" data-page-node-id="DIpASWeHlL5H2UZYAzvLMA">腾讯混元：3D 生成的竞争，正从“能看”转向“能用”</text>
+      </g>
+    </svg>
+    <figcaption data-page-node-id="h7WXzXTfnH5EY2Aj6iv2TF">
+      <b data-page-node-id="DDYz6TyOdk9nz85Ufuh729">图 2 / AI 建模的三级跳</b>
+    </figcaption>
+  </figure>
+
+  <section class="wrap" data-page-node-id="Do6dyP0Cm8Gepimw3mQBHE">
+    <h3 id="stage" data-page-node-id="gInMuZQ3yS1ogq5JjvVepo"><span class="n" data-page-node-id="pRUtMZfu9ECGfuaSI1LGXD">2.1</span>它在流程的哪一段</h3>
+
+    <p data-page-node-id="VZQBiWuRFtDBhAocbY4o4g">Hy3D 3.6 的作用范围，集中在 PBR 流程的前四步：<strong data-page-node-id="Xub7q4Qkbce0nB73um0Z5d">高模底稿与整套 PBR 通道被一次调用覆盖</strong>；UV 顺手给出，但那是为贴图服务的，不是为渲染预算服务的；烘焙可能整步消失，因为材质是原生生成的。它不进入着色器、多光源验证与引擎测试。</p>
+  </section>
+
+  <figure class="reveal" data-page-node-id="uCbiKA1UFSmJGnhZ3CVVB6">
+    <svg viewBox="0 0 860 220" role="img" aria-label="PBR 七步流程上的岗位分布：建模与 PBR 贴图被 AI 一次生成覆盖，UV 被改写、烘焙可能消失，着色器与验证测试仍由中级以上承担" data-page-node-id="8ghcdESMjAGOgHPjO0rLrJ">
+      <g font-family="-apple-system,PingFang SC,sans-serif" data-page-node-id="iFiOC78NJQ8UQ7Q8eS3w4o">
+        <text x="28" y="49" font-size="9" fill="#9A9A90" data-page-node-id="7E354Y72cLjm2mUwQDxoP6">流程</text>
+        <text x="28" y="82" font-size="9" fill="#9A9A90" data-page-node-id="6MpE8EIoLUvqERgpELlFRm">谁在做</text>
+        <text x="28" y="118" font-size="9" fill="#9A9A90" data-page-node-id="H0H2jEdClblN2yJvZuRSsH">AI 的作用</text>
+
+        <g font-size="10" fill="#3D3D36" text-anchor="middle" data-page-node-id="6z3huN9Qjr9srgEAW0wNAX">
+          <rect x="86" y="30" width="98" height="32" fill="#fff" stroke="#D3CEC0" data-page-node-id="jy9H8RkLp7MFsS8dfycdah"></rect>
+          <text x="135" y="43" font-size="8" fill="#9A9A90" font-family="ui-monospace,monospace" data-page-node-id="28YZQKz5LL6mHFgdMZOF70">01</text>
+          <text x="135" y="56" data-page-node-id="5VCdiRVVjHZCQYnq4XhzBA">建模</text>
+          <rect x="192" y="30" width="98" height="32" fill="#fff" stroke="#D3CEC0" data-page-node-id="D0AJ4gADxH9r3G4bGKEsvG"></rect>
+          <text x="241" y="43" font-size="8" fill="#9A9A90" font-family="ui-monospace,monospace" data-page-node-id="Npt3pZkx2qH5iqjLUJ3Set">02</text>
+          <text x="241" y="56" data-page-node-id="KiPPWPpUEVzqzIZPDLKul9">UV 展开</text>
+          <rect x="298" y="30" width="98" height="32" fill="#fff" stroke="#D3CEC0" data-page-node-id="ZGoHrSWCPIuYMZ4JIkIz20"></rect>
+          <text x="347" y="43" font-size="8" fill="#9A9A90" font-family="ui-monospace,monospace" data-page-node-id="DAtW5Sa6PZcGTiakjJPoiV">03</text>
+          <text x="347" y="56" data-page-node-id="lQbKASKD7aTg3zxYW3qxGj">高低模烘焙</text>
+          <rect x="404" y="30" width="98" height="32" fill="#fff" stroke="#D3CEC0" data-page-node-id="itqw3dY9G9j8joeRKQnNRc"></rect>
+          <text x="453" y="43" font-size="8" fill="#9A9A90" font-family="ui-monospace,monospace" data-page-node-id="OEG0tZVtaSQECC7wwtRXVt">04</text>
+          <text x="453" y="56" data-page-node-id="NmRwSwYnBdGwKxnDl42DcD">PBR 贴图</text>
+          <rect x="510" y="30" width="98" height="32" fill="#fff" stroke="#D3CEC0" data-page-node-id="On4WXjIh66quefnnSHzrub"></rect>
+          <text x="559" y="43" font-size="8" fill="#9A9A90" font-family="ui-monospace,monospace" data-page-node-id="CO9yg6C9od7S6lp3U7qwdM">05</text>
+          <text x="559" y="56" data-page-node-id="Hf7prcQrtEtWP4ALHxeIAj">着色器</text>
+          <rect x="616" y="30" width="98" height="32" fill="#fff" stroke="#D3CEC0" data-page-node-id="fJ7BFBpFNx5T3ibMDvtKEy"></rect>
+          <text x="665" y="43" font-size="8" fill="#9A9A90" font-family="ui-monospace,monospace" data-page-node-id="CfPKa98Fkl10vsv1HEBUrc">06</text>
+          <text x="665" y="56" data-page-node-id="wki0vlaP0Ju90BwXEDBoEM">多光源验证</text>
+          <rect x="722" y="30" width="98" height="32" fill="#fff" stroke="#D3CEC0" data-page-node-id="YaccXdtvPmdSSBxhges3iN"></rect>
+          <text x="771" y="43" font-size="8" fill="#9A9A90" font-family="ui-monospace,monospace" data-page-node-id="g3xwfFtcsVHYTkwdkZ28MX">07</text>
+          <text x="771" y="56" data-page-node-id="D5YAHBfFqPgkTPUE8kEYjz">引擎测试</text>
+        </g>
+
+        <g font-size="9" fill="#6E6E64" text-anchor="middle" data-page-node-id="hTvsywaAVkpuTBXsQiBC2z">
+          <rect x="86" y="68" width="98" height="26" fill="#FBFAF9" stroke="#E4E0D5" data-page-node-id="2tDpDfjJEe8IPlK6KfAjV8"></rect>
+          <text x="135" y="85" data-page-node-id="BXtsxeJs1dAk9kVcdPu6eu">新人</text>
+          <rect x="192" y="68" width="98" height="26" fill="#FBFAF9" stroke="#E4E0D5" data-page-node-id="Kk6D4Fk5aKewnHfBAMhUhH"></rect>
+          <text x="241" y="85" data-page-node-id="ODYRy6uqnwGtcubYyTlz97">新人</text>
+          <rect x="298" y="68" width="98" height="26" fill="#FBFAF9" stroke="#E4E0D5" data-page-node-id="yibgppModZm0pewaC6hq6o"></rect>
+          <text x="347" y="85" data-page-node-id="UIoJ6clavUuOXJNv5HUePf">新人</text>
+          <rect x="404" y="68" width="98" height="26" fill="#FBFAF9" stroke="#E4E0D5" data-page-node-id="DIPOkFhU6OiYCADdtbQcfi"></rect>
+          <text x="453" y="85" data-page-node-id="wqwmPKSHU3mUh4YgS30KyO">新人 → 中级</text>
+          <rect x="510" y="68" width="98" height="26" fill="#FBFAF9" stroke="#E4E0D5" data-page-node-id="0ewEdIzicqUf2LdAH9KagG"></rect>
+          <text x="559" y="85" data-page-node-id="7HkM8VpI8NT2Ih8M14AhJE">中级</text>
+          <rect x="616" y="68" width="98" height="26" fill="#FBFAF9" stroke="#E4E0D5" data-page-node-id="sbVrv8oEbBmgPQjCV3xCbN"></rect>
+          <text x="665" y="85" data-page-node-id="XDqUzBZFYdAlEKbXcTwMCM">资深</text>
+          <rect x="722" y="68" width="98" height="26" fill="#FBFAF9" stroke="#E4E0D5" data-page-node-id="GOVTbpxmJB9m1fTWdxR4uN"></rect>
+          <text x="771" y="85" data-page-node-id="VllHhM2xVJTzfjIlcUVoj3">资深 / TA</text>
+        </g>
+
+        <g text-anchor="middle" data-page-node-id="B6Am9xJy5AyZy37CwTBQNV">
+          <rect x="86" y="100" width="98" height="30" fill="#EAF1EF" stroke="#0B5B55" data-page-node-id="1XftrHwWWA96LmtuR2OfCV"></rect>
+          <text x="135" y="114" font-size="9" fill="#0B5B55" font-weight="600" data-page-node-id="SuFkz7BToiQ8RZcOOrr1sA">AI 覆盖</text>
+          <text x="135" y="125" font-size="8" fill="#2E6C67" data-page-node-id="p2DQgIg6a0I27h11znLJQN">高模底稿</text>
+
+          <rect x="192" y="100" width="98" height="30" fill="#F5F0E4" stroke="#A8843C" data-page-node-id="N3M2tUaraBN7YCVu5LNWFR"></rect>
+          <text x="241" y="114" font-size="9" fill="#6B5220" font-weight="600" data-page-node-id="v7ohKb9kPU9kNf4PkasMEQ">AI 改写</text>
+          <text x="241" y="125" font-size="8" fill="#7A6031" data-page-node-id="0HL80l92qaaZChCv1yPYid">从排 UV 到查 UV</text>
+
+          <rect x="298" y="100" width="98" height="30" fill="#fff" stroke="#A8843C" stroke-dasharray="4 3" data-page-node-id="65sqY7czCCYuHJ2WRMWg7d"></rect>
+          <text x="347" y="114" font-size="9" fill="#6B5220" font-weight="600" data-page-node-id="JuCZmq43gBGAwq5CqoyGPo">可能消失</text>
+          <text x="347" y="125" font-size="8" fill="#7A6031" data-page-node-id="LSYVlki1BlDuWAuHkczfnQ">视资产来源</text>
+
+          <rect x="404" y="100" width="98" height="30" fill="#EAF1EF" stroke="#0B5B55" data-page-node-id="DKnImyueRgQiZLupTj38Ea"></rect>
+          <text x="453" y="114" font-size="9" fill="#0B5B55" font-weight="600" data-page-node-id="GEoE8zXLj85HqlIVGNIlzH">AI 覆盖</text>
+          <text x="453" y="125" font-size="8" fill="#2E6C67" data-page-node-id="dHXlNuNkR5NAq2TKyrE8Vc">四通道一次出</text>
+
+          <rect x="510" y="100" width="98" height="30" fill="#FBFBF9" stroke="#C9C3B4" data-page-node-id="Agja8QWShXHEJ6U0usoP0L"></rect>
+          <text x="559" y="118" font-size="8.5" fill="#9A9A90" data-page-node-id="VNgSedlNEqBthbVnZsqlSa">不介入</text>
+          <rect x="616" y="100" width="98" height="30" fill="#FBFBF9" stroke="#C9C3B4" data-page-node-id="0XgCYHNcnWL0zHuyGx3WSP"></rect>
+          <text x="665" y="118" font-size="8.5" fill="#9A9A90" data-page-node-id="7vUEQjCicuH7kHeGpReM0U">不介入</text>
+          <rect x="722" y="100" width="98" height="30" fill="#FBFBF9" stroke="#C9C3B4" data-page-node-id="Y1uSA741aX5KoYXI7b3ATG"></rect>
+          <text x="771" y="118" font-size="8.5" fill="#9A9A90" data-page-node-id="mQnpaEfM4DMlUGFSctE4wh">不介入</text>
+        </g>
+
+        <line x1="86" y1="140" x2="510" y2="140" stroke="#0B5B55" stroke-width="1" opacity=".45" data-page-node-id="7NCxsbf2RiXNpGVCxZaJLO"></line>
+        <line x1="86" y1="136" x2="86" y2="144" stroke="#0B5B55" stroke-width="1" opacity=".45" data-page-node-id="BT7Kz8z9j0twI9ZBEZXETX"></line>
+        <line x1="508" y1="136" x2="508" y2="144" stroke="#0B5B55" stroke-width="1" opacity=".45" data-page-node-id="BxeZnzN7W6ILgybGR3TGoc"></line>
+        <line x1="512" y1="140" x2="820" y2="140" stroke="#C9C3B4" stroke-width="1" data-page-node-id="WYuCfmjLsT1A8jNRSSljOF"></line>
+        <line x1="514" y1="136" x2="514" y2="144" stroke="#C9C3B4" stroke-width="1" data-page-node-id="4zVCIMwyPxgx3a6mE4IPgZ"></line>
+        <line x1="818" y1="136" x2="818" y2="144" stroke="#C9C3B4" stroke-width="1" data-page-node-id="CQOR32nzuZD28dgl8cl46G"></line>
+
+        <text x="86" y="158" font-size="9.5" fill="#0B5B55" data-page-node-id="17rbdg4xBfinQSw97Jv2ab">新人区间：过去靠这段练手</text>
+
+        <text x="86" y="184" font-size="10.5" fill="#3D3D36" data-page-node-id="Z23I5avb8bW2qr6sh9X6Tp">被覆盖的四步，正是新人待的地方；剩下的三步，本来就是中级以上在把关。</text>
+        <text x="86" y="204" font-size="10.5" fill="#A9502B" data-page-node-id="KFnb08gzoyBRchEIscxLmw"></text>
+      </g>
+    </svg>
+    <figcaption data-page-node-id="tQGaSLV0x7vcUnhYHFTDqk">
+      <b data-page-node-id="BUxIhOQocpA1oid3M6Bbus">图 3 / 七步流程上的岗位分布</b>
+      一次生成覆盖建模的高模段与整套贴图，改写了 UV（从“排”到“查了重排”），可能让烘焙整步消失。被覆盖的是建模区间，剩下的是判断区间，而这两段在过去的成长路径上本来是连续的。
+    </figcaption>
+  </figure>
+
+  <section class="wrap reveal" data-page-node-id="nq7dj4kVLWH6f9fb8A3exL">
+    <h3 id="questions" data-page-node-id="bCVdOyFdTrudzIyqV0YpuE"><span class="n" data-page-node-id="8zr4W0fadFWKR8fjOdVdxL">2.2</span>四个问题</h3>
+
+    <p data-page-node-id="gE07Ug3UiDSnWU2P7GQ3Ve">在描述完 Hy3D 3.6 之后，根据我自身经历，在观察 PBR 流程被 AI 覆盖的过程、结合自己的建模实践，以及对招聘、外包行情的持续了解之后，提出并梳理出的判断。四个问题分别落在能力的养成、质量与责任、执行计价体系与职业身份四个维度上。</p>
+  </section>
+
+  <section class="wrap" data-page-node-id="Ctw8atEH8VlNFg6yEHjpi0">
+    <h4 id="break" data-page-node-id="uLQSuVQuzTxk38kFbJBvDR"><span class="n" data-page-node-id="QL74XSHDD8xSF50B01qG0u">2.2.1</span>问题一：能力养成通道的缺失</h4>
+
+    <p data-page-node-id="ZDX98nArFGHzVExj1rd7Gv">传统路径里，新人靠大量制作背景道具的PBR贴图、手动展UV、反复修正布线，在做—错—改的循环中长出对材质物理属性与管线约束的理解。这些任务有效，恰恰因为它们足够多、足够标准化、足够允许犯错。Hy3D 3.6 一次输出包含基础色、金属度、粗糙度、法线的贴图组，初级建模师不再被要求逐通道执行，入门的证明被 AI 以极低成本量产了。我认为真正的风险不是没人会建模，而是下一代高级技术美术失去了在生产现场积累经验的路径。</p>
+  </section>
+
+  <section class="wrap" data-page-node-id="IAFzyZiIkd9kBe76JmmKGm">
+    <h4 id="quality" data-page-node-id="HVe8pVK9w2BjWX3v2bSz1i"><span class="n" data-page-node-id="J02QEYXWxqfMgkiLSLK2Ag">2.2.2</span>问题二：AI生成的内容与商用仍有差距</h4>
+
+    <p data-page-node-id="Bpl1qAGdJjxlkz5vp5T6Wj">AI生成的内容和商用可交付之间仍然具有差距，AI生成的拓扑常是三角面堆砌，容易出现布线混乱、难以直接绑定和动画的问题；细节精度、面数控制、UV展开规范、法线烘焙一致性，离工业标准仍有部分差距。AI把制作的成本降下来，却把判断和修正的成本留给了人。外包市场的反应是，2025 年前后，厂商在需求里附加：如果用了AI，请不要直接交付生成结果，必须手绘一遍。这条要求的逻辑是AI输出的质量责任无法由工具承担，必须由人重新建立可信度。建模师的工作从从零制作变成审核AI输出、判断哪里必须修正，而审核与修正所需的判断力，正是传统任务阶梯本应培养的能力。工具越高效，判断力的需求越密集，而培养判断力的通道却被不断收缩。</p>
+  </section>
+
+  <section class="wrap" data-page-node-id="khByfbHSDfTVP8QwlxREyz">
+    <h4 id="pricing" data-page-node-id="ZqC35hFnGrReoTxZMEzAKY"><span class="n" data-page-node-id="WtuUylu3J7KUbB2IzQVt0b">2.2.3</span>问题三：执行贬值而判断升值</h4>
+
+    <p data-page-node-id="fptbjMZCIRIpHHN9hiaHmE">外包按人和天计价的逻辑正在被AI松动：AI压缩了实际制作工天，但修改、修正的工作量并未同步减少。更深的是价值的转移，当生成变得便宜，判断就会变得昂贵。过去一个中级建模师的价值主要体现在能按规范执行多少工作量；现在体现在能判断哪些 AI 输出的内容可以放行、哪些必须退回、修正的依据是什么。我认为这种转移方向对从业者并不友好，因为被裁撤的往往是执行层的员工，而对判断层的岗位要求则更高、数量更少。以量产和低价为优势的外包团队首当其冲，部分减面工作已能被 AI 替代，整包需求在缩减，并不是需求在减少导致简单地在减岗。</p>
+  </section>
+
+  <section class="wrap" data-page-node-id="rA7ze9nU8ZRDfr94RqjkQA">
+    <h4 id="identity" data-page-node-id="CNoJISijxZ5OhEBN9E6GYB"><span class="n" data-page-node-id="EP1mwDLZeBAVMDYgj70hht">2.2.4</span>问题四：职业身份的心理认同的松动</h4>
+
+    <p data-page-node-id="N9XOTTrN2hWjZAwGD2D1CL">对建模师个体，最直接的冲击未必是收入，而是专业身份的定义危机。Amos、Zhang 与 Wilson（2026）对娱乐行业 22 位数字艺术家的深度访谈记录到：从业者普遍经历焦虑、抑郁与存在性关切，那是我赖以定义自己的那件事突然不算数了的失重感。研究把这种感知分成个人风险与结构风险——个人层面是失业、去技能化、时间压力增大与工资被压制，行业层面是产品质量下降、新人才受挫与市场饱和。当“被工具辅助”滑向“被工具替代”，职业身份的心理锚点便随之松动。这也是我所亲身经历过的体验。</p>
+  </section>
+
+  <nav class="pager" data-page-node-id="01tvNUZiUgD7JHgTGctYOI">
+    <a href="about.html" data-page-node-id="DadR7I7IzgNc4vTGcK41Gj"><span class="dir" data-page-node-id="ah1jkqCxdBbt8Fsh3NvyZN">上一页</span>职业画像</a>
+    <a class="next" href="design.html" data-page-node-id="vw0Qo3Nx8znWhys0pRs5ld"><span class="dir" data-page-node-id="HIJYUUcpDUXCDy7AS9YT6O">下一页</span>福祉设计 →</a>
+  </nav>
+
+  <footer class="site" data-page-node-id="n76dcSEkRtGHZIdLzjMY8C">
+    在生成与交付之间 · INT6140 个人作品集 · 2026<br data-page-node-id="OgXoFOJfZSzrTVQQKYxg5H">
+  </footer>
+</main>
+
+<script src="assets/site.js"></script>
+
+</body>
+</html>
